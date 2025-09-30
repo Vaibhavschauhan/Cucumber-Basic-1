@@ -1,0 +1,115 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-functionality-on-demo-blaze;successful-login-with-valid-credentials",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Successful login with valid credentials",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the Demo Blaze login page",
+            "match": {
+              "location": "login.steps.ts:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2672306200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I enter a valid username and password",
+            "match": {
+              "location": "login.steps.ts:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 199759800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "I click on the login button",
+            "match": {
+              "location": "login.steps.ts:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 299233299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "I should see the user logged in successfully",
+            "match": {
+              "location": "login.steps.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2286859600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "User select a product and click on it",
+            "match": {
+              "location": "login.steps.ts:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1968511200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "Check product is displayed in cart folder",
+            "match": {
+              "location": "login.steps.ts:40"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 378130499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "Click on contact link and send message",
+            "match": {
+              "location": "login.steps.ts:48"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 618396199
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-functionality-on-demo-blaze",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login functionality on Demo Blaze",
+    "tags": [],
+    "uri": "login.feature"
+  }
+]

@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "npx cucumber-js --require ts-node/register --require ./login.steps.ts ./login.feature"
+    "test": "npx cucumber-js --require  ts-node/register --require ./login.steps.ts ./login.feature  --format json:reports/cucumber_report.json"
   },
   "keywords": [],
   "author": "",
@@ -12,5 +12,8 @@
   "dependencies": {
     "@cucumber/cucumber": "^12.2.0",
     "playwright": "^1.55.1"
+  },
+  "devDependencies": {
+    "cucumber-html-reporter": "^7.2.0"
   }
 }
