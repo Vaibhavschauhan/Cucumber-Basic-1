@@ -19,7 +19,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 2672306200
+              "duration": 2662049700
             }
           },
           {
@@ -32,7 +32,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 199759800
+              "duration": 217939199
             }
           },
           {
@@ -45,7 +45,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 299233299
+              "duration": 287771099
             }
           },
           {
@@ -58,7 +58,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 2286859600
+              "duration": 2111194099
             }
           },
           {
@@ -71,7 +71,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1968511200
+              "duration": 1887862299
             }
           },
           {
@@ -84,7 +84,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 378130499
+              "duration": 2264268200
             }
           },
           {
@@ -93,11 +93,11 @@
             "line": 10,
             "name": "Click on contact link and send message",
             "match": {
-              "location": "login.steps.ts:48"
+              "location": "login.steps.ts:49"
             },
             "result": {
               "status": "passed",
-              "duration": 618396199
+              "duration": 988478699
             }
           }
         ],

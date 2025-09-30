@@ -40,14 +40,18 @@ When('User select a product and click on it', async () => {
 Then('Check product is displayed in cart folder', async () => {
   await page.locator("#cartur").click();
   const product = page.getByText('Samsung galaxy s6');
-  await product.isVisible;
-  // const proname=product.textContent();
-  // expect(proname).toBe();
+  product.isVisible;
+  // Using waitForSelector directly
+  await page.waitForSelector("//td[text()='Samsung galaxy s6']", { state: "visible" });
+
 });
 
 Then('Click on contact link and send message', async () => {
   await page.locator("//a[text()='Contact']").click();
   await page.locator('#recipient-email').fill('example@gmail.com');
   await page.locator("#recipient-name").fill('Dinga');
-  
+  await page.locator('#message-text').fill('I dont have any problem');
+  await page.locator("//button[@onclick='send()']").click();
+  await page.on('dialog', dialog => dialog.accept());
+
 });
